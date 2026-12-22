@@ -157,7 +157,7 @@
   <!-- 2. CATÁLOGO / ENCOMENDAS -->
   <section id="encomendas" class="scroll-mt-24 py-16 px-5 bg-bege/60 border-y border-castanho/5">
     <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-11">
+      <div class="text-center mb-10">
         <p class="uppercase tracking-[0.22em] text-[11px] text-dourado font-semibold mb-2">Menu Artesanal</p>
         <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-2.5">Os Nossos Bolos</h2>
         <p class="text-castanho-claro text-sm max-w-md mx-auto leading-relaxed">
@@ -166,7 +166,7 @@
       </div>
 
       <!-- 2A. DESTAQUE DE CAMPANHA (compacto e centrado; some sozinho se apagares o pack) -->
-      <div id="catalogo-destaque" class="max-w-3xl mx-auto mb-12 hidden"></div>
+      <div id="catalogo-destaque" class="max-w-xl mx-auto mb-10 hidden"></div>
 
       <!-- 2B. BOLOS CASEIROS (4 colunas compactas numa só fila no computador) -->
       <div class="mb-12">
@@ -441,7 +441,7 @@
 
     function criarCarrosselHTML(p, classeContainer) {
       const etiquetaHTML = p.etiqueta ? `
-        <span class="absolute top-3 left-3 z-10 bg-dourado/95 backdrop-blur-sm text-creme text-[10px] font-semibold uppercase tracking-widest px-2.5 py-1 rounded-full shadow-sm">
+        <span class="absolute top-2.5 left-2.5 z-10 bg-dourado/95 backdrop-blur-sm text-creme text-[9px] font-semibold uppercase tracking-widest px-2 py-0.5 rounded-full shadow-sm">
           ✨ ${p.etiqueta}
         </span>
       ` : '';
@@ -478,48 +478,50 @@
     PRODUTOS.forEach((p) => {
       indiceFotoAtual[p.id] = 0;
 
-      // 1. DESTAQUE DE NATAL (compacto, refinado e centrado)
+      // 1. DESTAQUE DE NATAL (bem compacto, proporção horizontal limpa)
       if (p.categoria === 'destaque') {
         const inicial = p.opcoes[0];
         const card = document.createElement('div');
         card.id = p.id;
-        card.className = 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden border border-dourado/50 shadow-sm hover:shadow-md transition grid grid-cols-1 sm:grid-cols-12';
+        card.className = 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden border border-dourado/50 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row';
 
         card.innerHTML = `
-          <div class="sm:col-span-5">
-            ${criarCarrosselHTML(p, 'aspect-[4/3] sm:aspect-auto sm:h-full')}
+          <div class="sm:w-48 shrink-0">
+            ${criarCarrosselHTML(p, 'aspect-[16/10] sm:aspect-auto sm:h-full')}
           </div>
-          <div class="sm:col-span-7 p-5 sm:p-6 flex flex-col justify-between">
+          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
             <div>
-              <p class="uppercase tracking-[0.18em] text-[10px] text-dourado font-semibold mb-1">
+              <p class="uppercase tracking-[0.16em] text-[10px] text-dourado font-semibold mb-0.5">
                 ${p.subtituloDestaque || 'Destaque'}
               </p>
-              <div class="flex flex-wrap justify-between items-baseline gap-2 mb-0.5">
-                <h3 class="font-serif text-2xl font-semibold text-castanho">${p.nome}</h3>
+              <div class="flex flex-wrap justify-between items-baseline gap-2">
+                <h3 class="font-serif text-xl leading-tight font-semibold text-castanho">${p.nome}</h3>
                 <div class="whitespace-nowrap">
-                  <span id="preco-antigo-${p.id}" class="text-xs text-castanho-claro/65 line-through mr-1.5">${inicial.precoAntigo}</span>
-                  <span id="preco-${p.id}" class="font-semibold text-lg text-dourado">${inicial.preco}</span>
+                  <span id="preco-antigo-${p.id}" class="text-[11px] text-castanho-claro/65 line-through mr-1">${inicial.precoAntigo}</span>
+                  <span id="preco-${p.id}" class="font-semibold text-base text-dourado">${inicial.preco}</span>
                 </div>
               </div>
-              <p id="peso-${p.id}" class="text-[11px] text-castanho-claro/80 mb-2.5">${inicial.peso}</p>
-              <p class="text-xs sm:text-sm text-castanho-claro mb-4 leading-relaxed">${p.descricao}</p>
+              <p id="peso-${p.id}" class="text-[11px] text-castanho-claro/75 mb-1.5">${inicial.peso}</p>
+              <p class="text-xs text-castanho-claro leading-relaxed">${p.descricao}</p>
+            </div>
 
-              <!-- Seletor de Tamanhos -->
-              <div class="grid grid-cols-3 gap-1 bg-bege/80 p-1 rounded-xl mb-4">
+            <div>
+              <!-- Seletor de Tamanhos compacto -->
+              <div class="grid grid-cols-3 gap-1 bg-bege/80 p-0.5 rounded-lg mb-2.5">
                 ${p.opcoes.map((op, i) => `
                   <button type="button"
                     onclick="mudarTamanho('${p.id}', ${i})"
-                    class="btn-tam-${p.id} text-[11px] py-1.5 rounded-lg font-medium transition ${i === 0 ? 'bg-castanho text-creme shadow-sm' : 'text-castanho-claro hover:text-castanho'}">
+                    class="btn-tam-${p.id} text-[11px] py-1 rounded-md font-medium transition ${i === 0 ? 'bg-castanho text-creme shadow-sm' : 'text-castanho-claro hover:text-castanho'}">
                     ${op.label}
                   </button>
                 `).join('')}
               </div>
-            </div>
 
-            <a id="link-${p.id}" href="${inicial.stripeUrl}" target="_blank" rel="noopener"
-               class="block w-full text-center bg-dourado text-creme py-2.5 rounded-full text-xs font-medium tracking-wide uppercase hover:bg-castanho transition">
-              Encomendar Pack (-10%)
-            </a>
+              <a id="link-${p.id}" href="${inicial.stripeUrl}" target="_blank" rel="noopener"
+                 class="block w-full text-center bg-dourado text-creme py-2 rounded-full text-[11px] font-medium tracking-wide uppercase hover:bg-castanho transition">
+                Encomendar Pack (-10%)
+              </a>
+            </div>
           </div>
         `;
 
@@ -653,12 +655,12 @@
       }
 
       const botoes = document.querySelectorAll(`.btn-tam-${produtoId}`);
-      const radiusClass = produto.categoria === 'destaque' ? 'rounded-lg' : 'rounded-md';
+      const pyClass = produto.categoria === 'destaque' ? 'py-1' : 'py-1.5';
       botoes.forEach((btn, i) => {
         if (i === opcaoIndex) {
-          btn.className = `btn-tam-${produtoId} text-[11px] py-1.5 ${radiusClass} font-medium transition bg-castanho text-creme shadow-sm`;
+          btn.className = `btn-tam-${produtoId} text-[11px] ${pyClass} rounded-md font-medium transition bg-castanho text-creme shadow-sm`;
         } else {
-          btn.className = `btn-tam-${produtoId} text-[11px] py-1.5 ${radiusClass} font-medium transition text-castanho-claro hover:text-castanho`;
+          btn.className = `btn-tam-${produtoId} text-[11px] ${pyClass} rounded-md font-medium transition text-castanho-claro hover:text-castanho`;
         }
       });
     }
