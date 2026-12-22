@@ -147,7 +147,7 @@
           <div id="hero-slides" class="w-full h-full relative"></div>
 
           <!-- Pontinhos indicadores do slideshow -->
-          <div id="hero-dots" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 bg-castanho/35 backdrop-blur-xs px-3 py-1.5 rounded-full z-10"></div>
+          <div id="hero-dots" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 bg-castanho/35 backdrop-blur-sm px-3 py-1.5 rounded-full z-10"></div>
         </div>
       </div>
 
@@ -158,14 +158,38 @@
   <section id="encomendas" class="scroll-mt-24 py-16 px-5 bg-bege/60 border-y border-castanho/5">
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-12">
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-3">Os Nossos Bolos</h2>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-3">O Nosso Catálogo</h2>
         <p class="text-castanho-claro text-sm sm:text-base max-w-lg mx-auto">
           Desliza pelas fotografias, escolhe o tamanho pretendido e clica em encomendar. As coberturas opcionais, a data de entrega e o pagamento (MB WAY ou Cartão) são escolhidos no passo seguinte.
         </p>
       </div>
 
-      <!-- Grelha gerada automaticamente pelo JavaScript abaixo -->
-      <div id="catalogo-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      <!-- 2A. DESTAQUE DE CAMPANHA (preenchido automaticamente se existir produto em destaque) -->
+      <div id="catalogo-destaque" class="mb-14 hidden"></div>
+
+      <!-- 2B. BOLOS CASEIROS (grelha simétrica 2×2) -->
+      <div class="mb-14">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 mb-7 border-b border-castanho/10">
+          <div>
+            <p class="uppercase tracking-[0.2em] text-[11px] text-dourado font-semibold mb-1">Feitos por encomenda</p>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-castanho">Bolos Caseiros</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-castanho-claro">Disponíveis em 3 tamanhos · Cobertura no topo opcional</p>
+        </div>
+        <div id="catalogo-bolos" class="grid grid-cols-1 md:grid-cols-2 gap-7"></div>
+      </div>
+
+      <!-- 2C. CAIXAS PARA PARTILHAR (lado a lado, altura compacta) -->
+      <div>
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 mb-7 border-b border-castanho/10">
+          <div>
+            <p class="uppercase tracking-[0.2em] text-[11px] text-dourado font-semibold mb-1">Prontas a servir</p>
+            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-castanho">Caixas para Partilhar</h3>
+          </div>
+          <p class="text-xs sm:text-sm text-castanho-claro">Ideais para oferecer, sobremesas ou pausas doces</p>
+        </div>
+        <div id="catalogo-caixas" class="grid grid-cols-1 md:grid-cols-2 gap-7"></div>
+      </div>
     </div>
   </section>
 
@@ -318,7 +342,9 @@
       // === INÍCIO CAMPANHA DE NATAL (apagar este bloco quando acabar o Natal) ===
       {
         id: 'pack-natal',
+        categoria: 'destaque',
         destaque: true,
+        subtituloDestaque: 'Edição Limitada · Especial Consoada',
         etiqueta: 'POUPA 10%',
         nome: 'Pack Especial de Natal',
         descricao: 'Bolo de Canela + Bolo de Cenoura feitos na hora para a tua Consoada, já com 10% de desconto imediato.',
@@ -334,6 +360,7 @@
       // === FIM CAMPANHA DE NATAL ===
       {
         id: 'chocolate',
+        categoria: 'bolos',
         nome: 'Bolo de Chocolate',
         descricao: 'Intenso, húmido e irresistível. Um clássico feito com dedicação.',
         imagens: ['img/chocolate-1.jpg', 'img/chocolate-2.jpg', 'img/chocolate-3.jpg'],
@@ -347,6 +374,7 @@
       },
       {
         id: 'cenoura',
+        categoria: 'bolos',
         nome: 'Bolo de Cenoura',
         descricao: 'Fofo, caseiro e cheio de sabor que desperta memórias de infância.',
         imagens: ['img/cenoura-1.jpg', 'img/cenoura-2.jpg', 'img/cenoura-3.jpg', 'img/cenoura-4.jpg'],
@@ -360,6 +388,7 @@
       },
       {
         id: 'canela',
+        categoria: 'bolos',
         nome: 'Bolo de Canela',
         descricao: 'Aromático e reconfortante, perfeito para acompanhar um café ou chá.',
         imagens: ['img/canela-1.jpg', 'img/canela-2.jpg', 'img/canela-3.jpg'],
@@ -373,6 +402,7 @@
       },
       {
         id: 'agriao',
+        categoria: 'bolos',
         nome: 'Bolo de Agrião',
         descricao: 'Surpreendentemente suave, macio e com a nossa receita artesanal.',
         imagens: ['img/agriao-1.jpg'],
@@ -386,6 +416,7 @@
       },
       {
         id: 'brownies',
+        categoria: 'caixas',
         nome: 'Brownies',
         descricao: 'Densos, chocolatudos e com aquela crosta perfeita por cima.',
         imagens: ['img/brownies-1.jpg', 'img/brownies-2.jpg'],
@@ -396,6 +427,7 @@
       },
       {
         id: 'brookies',
+        categoria: 'caixas',
         nome: 'Brookies',
         descricao: 'A fusão perfeita entre a intensidade do brownie e o crocante da cookie.',
         imagens: ['img/brookies-1.jpg', 'img/brookies-2.jpg'],
@@ -407,18 +439,13 @@
     ];
 
     const indiceFotoAtual = {};
-    const grid = document.getElementById('catalogo-grid');
+    const containerDestaque = document.getElementById('catalogo-destaque');
+    const containerBolos = document.getElementById('catalogo-bolos');
+    const containerCaixas = document.getElementById('catalogo-caixas');
 
-    PRODUTOS.forEach((p) => {
-      indiceFotoAtual[p.id] = 0;
-      const card = document.createElement('div');
-      card.id = p.id;
-      card.className = p.destaque
-        ? 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden ring-2 ring-dourado shadow-md flex flex-col justify-between'
-        : 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm flex flex-col justify-between';
-
+    function criarCarrosselHTML(p, classeContainer) {
       const etiquetaHTML = p.etiqueta ? `
-        <span class="absolute top-3 left-3 z-10 bg-dourado text-creme text-[11px] font-semibold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+        <span class="absolute top-3.5 left-3.5 z-10 bg-dourado text-creme text-[11px] font-semibold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-sm">
           ✨ ${p.etiqueta}
         </span>
       ` : '';
@@ -427,49 +454,100 @@
       const controlosCarrossel = temVariasFotos ? `
           <!-- Botão Anterior -->
           <button type="button" onclick="mudarFoto('${p.id}', -1)" aria-label="Foto anterior"
-            class="absolute left-2 top-1/2 -translate-y-1/2 bg-creme/85 hover:bg-creme text-castanho w-8 h-8 rounded-full flex items-center justify-center shadow-sm transition">
+            class="absolute left-2.5 top-1/2 -translate-y-1/2 bg-creme/85 hover:bg-creme text-castanho w-8 h-8 rounded-full flex items-center justify-center shadow-sm transition">
             &#8249;
           </button>
 
           <!-- Botão Seguinte -->
           <button type="button" onclick="mudarFoto('${p.id}', 1)" aria-label="Foto seguinte"
-            class="absolute right-2 top-1/2 -translate-y-1/2 bg-creme/85 hover:bg-creme text-castanho w-8 h-8 rounded-full flex items-center justify-center shadow-sm transition">
+            class="absolute right-2.5 top-1/2 -translate-y-1/2 bg-creme/85 hover:bg-creme text-castanho w-8 h-8 rounded-full flex items-center justify-center shadow-sm transition">
             &#8250;
           </button>
 
           <!-- Pontinhos indicadores -->
-          <div class="absolute bottom-2.5 left-1/2 -translate-x-1/2 flex gap-1.5 bg-castanho/35 backdrop-blur-xs px-2 py-1 rounded-full">
+          <div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-1.5 bg-castanho/35 backdrop-blur-sm px-2.5 py-1 rounded-full">
             ${p.imagens.map((_, i) => `
               <span id="dot-${p.id}-${i}" class="w-1.5 h-1.5 rounded-full transition ${i === 0 ? 'bg-creme' : 'bg-creme/45'}"></span>
             `).join('')}
           </div>
       ` : '';
 
-      const carrosselHTML = `
-        <div class="relative aspect-[4/3] bg-bege overflow-hidden group">
+      return `
+        <div class="relative ${classeContainer} bg-bege overflow-hidden group">
           ${etiquetaHTML}
           <img id="img-${p.id}" src="${p.imagens[0]}" alt="${p.nome}" class="w-full h-full object-cover transition duration-300"
                onerror="this.src='https://placehold.co/600x450/F0E9DF/3B281E?text=${encodeURIComponent(p.nome)}'">
           ${controlosCarrossel}
         </div>
       `;
+    }
+
+    PRODUTOS.forEach((p) => {
+      indiceFotoAtual[p.id] = 0;
+
+      // 1. CARTÃO HORIZONTAL DE DESTAQUE (PACK ESPECIAL DE NATAL)
+      if (p.categoria === 'destaque') {
+        const inicial = p.opcoes[0];
+        const card = document.createElement('div');
+        card.id = p.id;
+        card.className = 'scroll-mt-32 bg-creme rounded-3xl overflow-hidden ring-2 ring-dourado shadow-md grid grid-cols-1 md:grid-cols-12';
+
+        card.innerHTML = `
+          <div class="md:col-span-6">
+            ${criarCarrosselHTML(p, 'aspect-[4/3] md:aspect-auto md:h-full md:min-h-[340px]')}
+          </div>
+          <div class="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+            <div>
+              <p class="uppercase tracking-[0.2em] text-[11px] text-dourado font-semibold mb-2">
+                ${p.subtituloDestaque || 'Destaque'}
+              </p>
+              <div class="flex flex-wrap justify-between items-baseline gap-2 mb-1">
+                <h3 class="font-serif text-3xl font-semibold text-castanho">${p.nome}</h3>
+                <div class="text-right whitespace-nowrap">
+                  <span id="preco-antigo-${p.id}" class="text-sm text-castanho-claro/70 line-through mr-2">${inicial.precoAntigo}</span>
+                  <span id="preco-${p.id}" class="font-semibold text-2xl text-dourado">${inicial.preco}</span>
+                </div>
+              </div>
+              <p id="peso-${p.id}" class="text-xs text-castanho-claro mb-4">${inicial.peso}</p>
+              <p class="text-sm sm:text-base text-castanho-claro mb-6 leading-relaxed">${p.descricao}</p>
+
+              <!-- Seletor de Tamanhos -->
+              <div class="grid grid-cols-3 gap-1.5 bg-bege/80 p-1 rounded-xl mb-6">
+                ${p.opcoes.map((op, i) => `
+                  <button type="button"
+                    onclick="mudarTamanho('${p.id}', ${i})"
+                    class="btn-tam-${p.id} text-xs py-2.5 rounded-lg font-medium transition ${i === 0 ? 'bg-castanho text-creme shadow-sm' : 'text-castanho-claro hover:text-castanho'}">
+                    ${op.label}
+                  </button>
+                `).join('')}
+              </div>
+            </div>
+
+            <a id="link-${p.id}" href="${inicial.stripeUrl}" target="_blank" rel="noopener"
+               class="block w-full text-center bg-dourado text-creme py-3.5 rounded-full text-sm font-medium hover:bg-castanho transition shadow-sm">
+              Encomendar Pack (-10%)
+            </a>
+          </div>
+        `;
+
+        containerDestaque.classList.remove('hidden');
+        containerDestaque.appendChild(card);
+        return;
+      }
+
+      // 2. CARTÕES DOS BOLOS CASEIROS (2×2)
+      const card = document.createElement('div');
+      card.id = p.id;
+      card.className = 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm flex flex-col justify-between';
 
       if (p.tipo === 'tamanhos') {
         const inicial = p.opcoes[0];
-        const precoAntigoHTML = inicial.precoAntigo
-          ? `<span id="preco-antigo-${p.id}" class="text-xs text-castanho-claro/70 line-through mr-1.5">${inicial.precoAntigo}</span>`
-          : '';
-        const btnClasse = p.destaque
-          ? 'block w-full text-center bg-dourado text-creme py-3 rounded-full text-sm font-medium hover:bg-castanho transition shadow-sm'
-          : 'block w-full text-center bg-castanho text-creme py-3 rounded-full text-sm font-medium hover:bg-dourado transition';
-        const btnTexto = p.destaque ? 'Encomendar Pack (-10%)' : 'Encomendar';
-
         const cobInicial = p.temCoberturas ? COBERTURAS_POR_TAMANHO[inicial.label] : null;
         const coberturasHTML = cobInicial ? `
-          <div class="bg-bege/55 border border-dourado/25 rounded-xl p-3 mb-2">
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-semibold uppercase tracking-wider text-dourado">✨ Cobertura no topo</span>
-              <span class="text-[10px] text-castanho-claro/80 italic">opcional no checkout</span>
+          <div class="bg-bege/55 border border-dourado/25 rounded-xl px-3.5 py-3 mb-2">
+            <div class="flex flex-wrap items-center justify-between gap-x-2 gap-y-0.5 mb-2">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-dourado whitespace-nowrap">✨ Cobertura no topo</span>
+              <span class="text-[11px] text-castanho-claro/80 italic whitespace-nowrap">opcional no checkout</span>
             </div>
             <div class="space-y-1 text-xs">
               <div class="flex items-center justify-between text-castanho-claro">
@@ -486,19 +564,17 @@
 
         card.innerHTML = `
           <div>
-            ${carrosselHTML}
-            <div class="p-5">
+            ${criarCarrosselHTML(p, 'aspect-[4/3]')}
+            <div class="p-6">
               <div class="flex justify-between items-baseline gap-2 mb-1">
-                <h3 class="font-serif text-2xl font-semibold text-castanho">${p.nome}</h3>
-                <div class="text-right whitespace-nowrap">
-                  ${precoAntigoHTML}<span id="preco-${p.id}" class="font-semibold text-lg text-dourado">${inicial.preco}</span>
-                </div>
+                <h4 class="font-serif text-2xl font-semibold text-castanho">${p.nome}</h4>
+                <span id="preco-${p.id}" class="font-semibold text-lg text-dourado whitespace-nowrap">${inicial.preco}</span>
               </div>
               <p id="peso-${p.id}" class="text-xs text-castanho-claro mb-3">${inicial.peso}</p>
-              <p class="text-sm text-castanho-claro mb-4 leading-relaxed">${p.descricao}</p>
+              <p class="text-sm text-castanho-claro mb-5 leading-relaxed">${p.descricao}</p>
               
               <!-- Seletor de Tamanhos -->
-              <div class="grid grid-cols-3 gap-1.5 bg-bege/80 p-1 rounded-xl ${p.temCoberturas ? 'mb-3.5' : 'mb-5'}">
+              <div class="grid grid-cols-3 gap-1.5 bg-bege/80 p-1 rounded-xl mb-4">
                 ${p.opcoes.map((op, i) => `
                   <button type="button"
                     onclick="mudarTamanho('${p.id}', ${i})"
@@ -511,35 +587,37 @@
               ${coberturasHTML}
             </div>
           </div>
-          <div class="px-5 pb-5">
-            <a id="link-${p.id}" href="${inicial.stripeUrl}" target="_blank" rel="noopener" class="${btnClasse}">
-              ${btnTexto}
+          <div class="px-6 pb-6">
+            <a id="link-${p.id}" href="${inicial.stripeUrl}" target="_blank" rel="noopener"
+               class="block w-full text-center bg-castanho text-creme py-3 rounded-full text-sm font-medium hover:bg-dourado transition">
+              Encomendar
             </a>
           </div>
         `;
+        containerBolos.appendChild(card);
       } else {
+        // 3. CARTÕES DAS CAIXAS PARA PARTILHAR (BROWNIES & BROOKIES)
         card.innerHTML = `
           <div>
-            ${carrosselHTML}
-            <div class="p-5">
+            ${criarCarrosselHTML(p, 'aspect-[16/10]')}
+            <div class="p-6">
               <div class="flex justify-between items-baseline gap-2 mb-1">
-                <h3 class="font-serif text-2xl font-semibold text-castanho">${p.nome}</h3>
+                <h4 class="font-serif text-2xl font-semibold text-castanho">${p.nome}</h4>
                 <span class="font-semibold text-lg text-dourado whitespace-nowrap">${p.preco}</span>
               </div>
               <p class="text-xs text-castanho-claro mb-3">${p.detalhe}</p>
-              <p class="text-sm text-castanho-claro mb-4 leading-relaxed">${p.descricao}</p>
+              <p class="text-sm text-castanho-claro leading-relaxed">${p.descricao}</p>
             </div>
           </div>
-          <div class="px-5 pb-5">
+          <div class="px-6 pb-6">
             <a href="${p.stripeUrl}" target="_blank" rel="noopener"
                class="block w-full text-center bg-castanho text-creme py-3 rounded-full text-sm font-medium hover:bg-dourado transition">
               Encomendar
             </a>
           </div>
         `;
+        containerCaixas.appendChild(card);
       }
-
-      grid.appendChild(card);
     });
 
     function mudarFoto(produtoId, direcao) {
@@ -582,10 +660,11 @@
 
       const botoes = document.querySelectorAll(`.btn-tam-${produtoId}`);
       botoes.forEach((btn, i) => {
+        const paddingClass = produto.categoria === 'destaque' ? 'py-2.5' : 'py-2';
         if (i === opcaoIndex) {
-          btn.className = `btn-tam-${produtoId} text-xs py-2 rounded-lg font-medium transition bg-castanho text-creme shadow-sm`;
+          btn.className = `btn-tam-${produtoId} text-xs ${paddingClass} rounded-lg font-medium transition bg-castanho text-creme shadow-sm`;
         } else {
-          btn.className = `btn-tam-${produtoId} text-xs py-2 rounded-lg font-medium transition text-castanho-claro hover:text-castanho`;
+          btn.className = `btn-tam-${produtoId} text-xs ${paddingClass} rounded-lg font-medium transition text-castanho-claro hover:text-castanho`;
         }
       });
     }
