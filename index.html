@@ -33,87 +33,25 @@
       }
     }
   </script>
-
-  <!-- Animação do Oráculo Deslizante (Crawl estilo Telejornal) -->
-  <style>
-    @keyframes crawl-left {
-      0% { transform: translate3d(0, 0, 0); }
-      100% { transform: translate3d(-50%, 0, 0); }
-    }
-    .crawl-track {
-      display: flex;
-      width: max-content;
-      animation: crawl-left 28s linear infinite;
-      will-change: transform;
-    }
-    .crawl-bar:hover .crawl-track {
-      animation-play-state: paused;
-    }
-  </style>
 </head>
 <body class="bg-creme text-castanho font-sans antialiased selection:bg-dourado selection:text-white">
 
-  <!-- TOPO FIXO: ORÁCULO DESLIZANTE + NAVEGAÇÃO -->
-  <div class="sticky top-0 z-40">
-
-    <!-- === INÍCIO CAMPANHA DE NATAL (apagar este bloco quando acabar o Natal) === -->
-    <a href="#pack-natal" class="crawl-bar flex items-center h-9 sm:h-10 bg-castanho text-creme border-b border-dourado/40 overflow-hidden group cursor-pointer">
-      <!-- Etiqueta fixa à esquerda (estilo oráculo de telejornal) -->
-      <span class="relative z-10 h-full bg-dourado text-creme text-[10px] sm:text-xs font-semibold uppercase tracking-widest px-3 sm:px-4 flex items-center gap-1.5 shrink-0 shadow-[6px_0_12px_rgba(59,40,30,0.45)]">
-        <span>✨</span>
-        <span>Natal · -10%</span>
-      </span>
-
-      <!-- Texto contínuo a deslizar para a esquerda -->
-      <div class="flex-1 overflow-hidden flex items-center h-full">
-        <div class="crawl-track text-xs sm:text-sm tracking-wide">
-          <!-- Bloco 1 -->
-          <div class="flex shrink-0 items-center">
-            <span class="mx-8 whitespace-nowrap">
-              <strong class="text-dourado">ESPECIAL DE NATAL</strong> <span class="text-dourado mx-2">✦</span> Leva <strong>Bolo de Canela + Bolo de Cenoura</strong> com <strong>10% de desconto</strong> <span class="text-dourado mx-2">✦</span> Os bolos caseiros da tua Consoada · <span class="underline underline-offset-2">Encomenda já!</span>
-            </span>
-            <span class="mx-8 whitespace-nowrap">
-              <strong class="text-dourado">ESPECIAL DE NATAL</strong> <span class="text-dourado mx-2">✦</span> Leva <strong>Bolo de Canela + Bolo de Cenoura</strong> com <strong>10% de desconto</strong> <span class="text-dourado mx-2">✦</span> Os bolos caseiros da tua Consoada · <span class="underline underline-offset-2">Encomenda já!</span>
-            </span>
-            <span class="mx-8 whitespace-nowrap">
-              <strong class="text-dourado">ESPECIAL DE NATAL</strong> <span class="text-dourado mx-2">✦</span> Leva <strong>Bolo de Canela + Bolo de Cenoura</strong> com <strong>10% de desconto</strong> <span class="text-dourado mx-2">✦</span> Os bolos caseiros da tua Consoada · <span class="underline underline-offset-2">Encomenda já!</span>
-            </span>
-          </div>
-          <!-- Bloco 2 (cópia exata para loop contínuo sem cortes) -->
-          <div class="flex shrink-0 items-center" aria-hidden="true">
-            <span class="mx-8 whitespace-nowrap">
-              <strong class="text-dourado">ESPECIAL DE NATAL</strong> <span class="text-dourado mx-2">✦</span> Leva <strong>Bolo de Canela + Bolo de Cenoura</strong> com <strong>10% de desconto</strong> <span class="text-dourado mx-2">✦</span> Os bolos caseiros da tua Consoada · <span class="underline underline-offset-2">Encomenda já!</span>
-            </span>
-            <span class="mx-8 whitespace-nowrap">
-              <strong class="text-dourado">ESPECIAL DE NATAL</strong> <span class="text-dourado mx-2">✦</span> Leva <strong>Bolo de Canela + Bolo de Cenoura</strong> com <strong>10% de desconto</strong> <span class="text-dourado mx-2">✦</span> Os bolos caseiros da tua Consoada · <span class="underline underline-offset-2">Encomenda já!</span>
-            </span>
-            <span class="mx-8 whitespace-nowrap">
-              <strong class="text-dourado">ESPECIAL DE NATAL</strong> <span class="text-dourado mx-2">✦</span> Leva <strong>Bolo de Canela + Bolo de Cenoura</strong> com <strong>10% de desconto</strong> <span class="text-dourado mx-2">✦</span> Os bolos caseiros da tua Consoada · <span class="underline underline-offset-2">Encomenda já!</span>
-            </span>
-          </div>
-        </div>
-      </div>
-    </a>
-    <!-- === FIM CAMPANHA DE NATAL === -->
-
-    <!-- NAVEGAÇÃO -->
-    <header class="bg-creme/90 backdrop-blur-md border-b border-castanho/10">
-      <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-        <a href="#" class="font-serif text-2xl font-semibold tracking-wide text-castanho">
-          NanaBakery
-        </a>
-        <nav class="hidden sm:flex items-center gap-7 text-sm font-medium text-castanho-claro">
-          <a href="#encomendas" class="hover:text-castanho transition">Encomendas</a>
-          <a href="#como-funciona" class="hover:text-castanho transition">Entregas</a>
-          <a href="#quem-somos" class="hover:text-castanho transition">Quem Somos</a>
-        </nav>
-        <a href="#encomendas" class="bg-castanho text-creme text-xs sm:text-sm font-medium px-4 py-2 rounded-full hover:bg-dourado transition">
-          Encomendar
-        </a>
-      </div>
-    </header>
-
-  </div>
+  <!-- NAVEGAÇÃO FIXA -->
+  <header class="sticky top-0 z-40 bg-creme/90 backdrop-blur-md border-b border-castanho/10">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#" class="font-serif text-2xl font-semibold tracking-wide text-castanho">
+        NanaBakery
+      </a>
+      <nav class="hidden sm:flex items-center gap-7 text-sm font-medium text-castanho-claro">
+        <a href="#encomendas" class="hover:text-castanho transition">Encomendas</a>
+        <a href="#como-funciona" class="hover:text-castanho transition">Entregas</a>
+        <a href="#quem-somos" class="hover:text-castanho transition">Quem Somos</a>
+      </nav>
+      <a href="#encomendas" class="bg-castanho text-creme text-xs sm:text-sm font-medium px-4 py-2 rounded-full hover:bg-dourado transition">
+        Encomendar
+      </a>
+    </div>
+  </header>
 
   <!-- 1. HERO (TOPO COM SLIDESHOW AUTOMÁTICO DE 5 FOTOS) -->
   <section class="relative pt-10 pb-14 sm:pt-16 sm:pb-20 px-5">
@@ -155,7 +93,7 @@
   </section>
 
   <!-- 2. CATÁLOGO / ENCOMENDAS -->
-  <section id="encomendas" class="scroll-mt-24 py-16 px-5 bg-bege/60 border-y border-castanho/5">
+  <section id="encomendas" class="scroll-mt-20 py-16 px-5 bg-bege/60 border-y border-castanho/5">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-10">
         <p class="uppercase tracking-[0.22em] text-[11px] text-dourado font-semibold mb-2">Menu Artesanal</p>
@@ -165,10 +103,7 @@
         </p>
       </div>
 
-      <!-- 2A. DESTAQUE DE CAMPANHA (compacto e centrado; some sozinho se apagares o pack) -->
-      <div id="catalogo-destaque" class="max-w-xl mx-auto mb-10 hidden"></div>
-
-      <!-- 2B. BOLOS CASEIROS (4 colunas compactas numa só fila no computador) -->
+      <!-- 2A. BOLOS CASEIROS (4 colunas compactas numa só fila no computador) -->
       <div class="mb-12">
         <div class="flex items-center gap-4 mb-6">
           <h3 class="font-serif text-2xl font-semibold text-castanho whitespace-nowrap">Bolos Caseiros</h3>
@@ -178,7 +113,7 @@
         <div id="catalogo-bolos" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
       </div>
 
-      <!-- 2C. CAIXAS PARA PARTILHAR (2 cartões horizontais compactos) -->
+      <!-- 2B. CAIXAS PARA PARTILHAR (2 cartões horizontais compactos) -->
       <div>
         <div class="flex items-center gap-4 mb-6">
           <h3 class="font-serif text-2xl font-semibold text-castanho whitespace-nowrap">Caixas para Partilhar</h3>
@@ -191,7 +126,7 @@
   </section>
 
   <!-- 3. COMO FUNCIONA & ENTREGAS -->
-  <section id="como-funciona" class="scroll-mt-24 py-16 sm:py-20 px-5">
+  <section id="como-funciona" class="scroll-mt-20 py-16 sm:py-20 px-5">
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-12">
         <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-3">Como Funciona &amp; Entregas</h2>
@@ -225,7 +160,7 @@
   </section>
 
   <!-- 4. QUEM SOMOS -->
-  <section id="quem-somos" class="scroll-mt-24 py-16 sm:py-20 px-5 bg-bege/60 border-t border-castanho/5">
+  <section id="quem-somos" class="scroll-mt-20 py-16 sm:py-20 px-5 bg-bege/60 border-t border-castanho/5">
     <div class="max-w-4xl mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
         <div class="aspect-[4/5] max-w-sm mx-auto w-full rounded-2xl overflow-hidden bg-bege border border-castanho/10 shadow-sm">
@@ -336,24 +271,6 @@
 
     // 3. CATÁLOGO DE PRODUTOS (COM LINKS REAIS STRIPE)
     const PRODUTOS = [
-      // === INÍCIO CAMPANHA DE NATAL (apagar este bloco quando acabar o Natal) ===
-      {
-        id: 'pack-natal',
-        categoria: 'destaque',
-        subtituloDestaque: 'Edição de Natal · -10%',
-        etiqueta: 'POUPA 10%',
-        nome: 'Pack Especial de Natal',
-        descricao: 'Bolo de Canela + Bolo de Cenoura feitos na hora para a tua Consoada, já com 10% de desconto.',
-        imagens: ['img/canela-1.jpg', 'img/cenoura-1.jpg', 'img/canela-2.jpg', 'img/cenoura-2.jpg'],
-        tipo: 'tamanhos',
-        temCoberturas: false,
-        opcoes: [
-          { label: 'Pequeno', peso: '2 Bolos Pequenos (~2 a 3 kg)', precoAntigo: '22,00 €', preco: '19,80 €', stripeUrl: 'https://buy.stripe.com/4gMfZi3M67YXcZv9DidfG0e' },
-          { label: 'Médio',   peso: '2 Bolos Médios (~4 a 6 kg)',   precoAntigo: '27,00 €', preco: '24,30 €', stripeUrl: 'https://buy.stripe.com/bJe00k4Qaa759Nj16MdfG0f' },
-          { label: 'Grande',  peso: '2 Bolos Grandes (~8 a 10 kg)', precoAntigo: '37,00 €', preco: '33,30 €', stripeUrl: 'https://buy.stripe.com/14A28sbey931cZvaHmdfG0g' }
-        ]
-      },
-      // === FIM CAMPANHA DE NATAL ===
       {
         id: 'chocolate',
         categoria: 'bolos',
@@ -435,17 +352,10 @@
     ];
 
     const indiceFotoAtual = {};
-    const containerDestaque = document.getElementById('catalogo-destaque');
     const containerBolos = document.getElementById('catalogo-bolos');
     const containerCaixas = document.getElementById('catalogo-caixas');
 
     function criarCarrosselHTML(p, classeContainer) {
-      const etiquetaHTML = p.etiqueta ? `
-        <span class="absolute top-2.5 left-2.5 z-10 bg-dourado/95 backdrop-blur-sm text-creme text-[9px] font-semibold uppercase tracking-widest px-2 py-0.5 rounded-full shadow-sm">
-          ✨ ${p.etiqueta}
-        </span>
-      ` : '';
-
       const temVariasFotos = p.imagens.length > 1;
       const controlosCarrossel = temVariasFotos ? `
           <button type="button" onclick="mudarFoto('${p.id}', -1)" aria-label="Foto anterior"
@@ -467,7 +377,6 @@
 
       return `
         <div class="relative ${classeContainer} bg-bege overflow-hidden group">
-          ${etiquetaHTML}
           <img id="img-${p.id}" src="${p.imagens[0]}" alt="${p.nome}" class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.03]"
                onerror="this.src='https://placehold.co/600x450/F0E9DF/3B281E?text=${encodeURIComponent(p.nome)}'">
           ${controlosCarrossel}
@@ -478,65 +387,13 @@
     PRODUTOS.forEach((p) => {
       indiceFotoAtual[p.id] = 0;
 
-      // 1. DESTAQUE DE NATAL (bem compacto, proporção horizontal limpa)
-      if (p.categoria === 'destaque') {
-        const inicial = p.opcoes[0];
-        const card = document.createElement('div');
-        card.id = p.id;
-        card.className = 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden border border-dourado/50 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row';
-
-        card.innerHTML = `
-          <div class="sm:w-48 shrink-0">
-            ${criarCarrosselHTML(p, 'aspect-[16/10] sm:aspect-auto sm:h-full')}
-          </div>
-          <div class="p-4 flex-1 flex flex-col justify-between gap-3">
-            <div>
-              <p class="uppercase tracking-[0.16em] text-[10px] text-dourado font-semibold mb-0.5">
-                ${p.subtituloDestaque || 'Destaque'}
-              </p>
-              <div class="flex flex-wrap justify-between items-baseline gap-2">
-                <h3 class="font-serif text-xl leading-tight font-semibold text-castanho">${p.nome}</h3>
-                <div class="whitespace-nowrap">
-                  <span id="preco-antigo-${p.id}" class="text-[11px] text-castanho-claro/65 line-through mr-1">${inicial.precoAntigo}</span>
-                  <span id="preco-${p.id}" class="font-semibold text-base text-dourado">${inicial.preco}</span>
-                </div>
-              </div>
-              <p id="peso-${p.id}" class="text-[11px] text-castanho-claro/75 mb-1.5">${inicial.peso}</p>
-              <p class="text-xs text-castanho-claro leading-relaxed">${p.descricao}</p>
-            </div>
-
-            <div>
-              <!-- Seletor de Tamanhos compacto -->
-              <div class="grid grid-cols-3 gap-1 bg-bege/80 p-0.5 rounded-lg mb-2.5">
-                ${p.opcoes.map((op, i) => `
-                  <button type="button"
-                    onclick="mudarTamanho('${p.id}', ${i})"
-                    class="btn-tam-${p.id} text-[11px] py-1 rounded-md font-medium transition ${i === 0 ? 'bg-castanho text-creme shadow-sm' : 'text-castanho-claro hover:text-castanho'}">
-                    ${op.label}
-                  </button>
-                `).join('')}
-              </div>
-
-              <a id="link-${p.id}" href="${inicial.stripeUrl}" target="_blank" rel="noopener"
-                 class="block w-full text-center bg-dourado text-creme py-2 rounded-full text-[11px] font-medium tracking-wide uppercase hover:bg-castanho transition">
-                Encomendar Pack (-10%)
-              </a>
-            </div>
-          </div>
-        `;
-
-        containerDestaque.classList.remove('hidden');
-        containerDestaque.appendChild(card);
-        return;
-      }
-
-      // 2. BOLOS CASEIROS (cartões compactos em grelha de 4)
+      // 1. BOLOS CASEIROS (cartões compactos em grelha de 4)
       if (p.categoria === 'bolos') {
         const inicial = p.opcoes[0];
         const cobInicial = COBERTURAS_POR_TAMANHO[inicial.label];
         const card = document.createElement('div');
         card.id = p.id;
-        card.className = 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm hover:shadow-md hover:border-dourado/35 transition flex flex-col justify-between';
+        card.className = 'scroll-mt-24 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm hover:shadow-md hover:border-dourado/35 transition flex flex-col justify-between';
 
         card.innerHTML = `
           <div>
@@ -589,10 +446,10 @@
         return;
       }
 
-      // 3. CAIXAS PARA PARTILHAR (cartões horizontais elegantes, zero espaço vazio)
+      // 2. CAIXAS PARA PARTILHAR (cartões horizontais elegantes, zero espaço vazio)
       const card = document.createElement('div');
       card.id = p.id;
-      card.className = 'scroll-mt-32 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm hover:shadow-md hover:border-dourado/35 transition flex flex-col sm:flex-row';
+      card.className = 'scroll-mt-24 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm hover:shadow-md hover:border-dourado/35 transition flex flex-col sm:flex-row';
 
       card.innerHTML = `
         <div class="sm:w-44 md:w-48 shrink-0">
@@ -639,11 +496,6 @@
       document.getElementById(`peso-${produtoId}`).textContent = opcao.peso;
       document.getElementById(`link-${produtoId}`).href = opcao.stripeUrl;
 
-      const precoAntigoEl = document.getElementById(`preco-antigo-${produtoId}`);
-      if (precoAntigoEl && opcao.precoAntigo) {
-        precoAntigoEl.textContent = opcao.precoAntigo;
-      }
-
       if (produto.temCoberturas) {
         const cob = COBERTURAS_POR_TAMANHO[opcao.label];
         const acucarEl = document.getElementById(`cob-acucar-${produtoId}`);
@@ -655,12 +507,11 @@
       }
 
       const botoes = document.querySelectorAll(`.btn-tam-${produtoId}`);
-      const pyClass = produto.categoria === 'destaque' ? 'py-1' : 'py-1.5';
       botoes.forEach((btn, i) => {
         if (i === opcaoIndex) {
-          btn.className = `btn-tam-${produtoId} text-[11px] ${pyClass} rounded-md font-medium transition bg-castanho text-creme shadow-sm`;
+          btn.className = `btn-tam-${produtoId} text-[11px] py-1.5 rounded-md font-medium transition bg-castanho text-creme shadow-sm`;
         } else {
-          btn.className = `btn-tam-${produtoId} text-[11px] ${pyClass} rounded-md font-medium transition text-castanho-claro hover:text-castanho`;
+          btn.className = `btn-tam-${produtoId} text-[11px] py-1.5 rounded-md font-medium transition text-castanho-claro hover:text-castanho`;
         }
       });
     }
