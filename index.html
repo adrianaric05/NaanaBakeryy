@@ -44,6 +44,7 @@
       </a>
       <nav class="hidden sm:flex items-center gap-7 text-sm font-medium text-castanho-claro">
         <a href="#encomendas" class="hover:text-castanho transition">Encomendas</a>
+        <a href="#avaliacoes" class="hover:text-castanho transition">Avaliações</a>
         <a href="#como-funciona" class="hover:text-castanho transition">Entregas</a>
         <a href="#quem-somos" class="hover:text-castanho transition">Quem Somos</a>
       </nav>
@@ -125,8 +126,53 @@
     </div>
   </section>
 
-  <!-- 3. COMO FUNCIONA & ENTREGAS -->
-  <section id="como-funciona" class="scroll-mt-20 py-16 sm:py-20 px-5">
+  <!-- 3. AVALIAÇÕES GOOGLE -->
+  <section id="avaliacoes" class="scroll-mt-20 py-16 sm:py-20 px-5">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="uppercase tracking-[0.22em] text-[11px] text-dourado font-semibold mb-2">Opinião dos Clientes</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-2.5">Avaliações no Google</h2>
+        <p class="text-castanho-claro text-sm max-w-md mx-auto leading-relaxed">
+          Cada bolo sai do forno feito à medida. A tua opinião ajuda-nos a chegar a mais mesas em Braga e Barcelos.
+        </p>
+      </div>
+
+      <!-- Cartões de avaliações (aparecem automaticamente assim que preencheres AVALIACOES no script abaixo) -->
+      <div id="avaliacoes-grid" class="hidden grid grid-cols-1 md:grid-cols-3 gap-5 mb-8"></div>
+
+      <!-- Cartão de convite para avaliar no Google -->
+      <div class="max-w-2xl mx-auto bg-bege/55 border border-castanho/10 rounded-2xl p-6 sm:p-8 text-center">
+        <div class="flex items-center justify-center gap-1 text-dourado mb-3" aria-label="5 estrelas">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.175 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.286-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.175 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.286-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.175 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.286-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.175 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.286-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.367 2.447a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.367-2.447a1 1 0 00-1.175 0l-3.367 2.447c-.784.57-1.838-.197-1.539-1.118l1.286-3.957a1 1 0 00-.364-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+        </div>
+
+        <h3 class="font-serif text-2xl font-semibold text-castanho mb-2">
+          Já provaste a NanaBakery?
+        </h3>
+        <p class="text-sm text-castanho-claro max-w-md mx-auto mb-6 leading-relaxed">
+          Partilha a tua experiência em 30 segundos no Google e ajuda outros clientes a escolher o próximo bolo.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a href="https://g.page/r/CXZ3WK-82wyXECE/review" target="_blank" rel="noopener"
+             class="w-full sm:w-auto bg-castanho text-creme px-7 py-3 rounded-full text-xs sm:text-sm font-medium tracking-wide hover:bg-dourado transition shadow-sm">
+            Avaliar no Google
+          </a>
+          <a href="https://share.google/8mjmFxYH51PBZSYgk" target="_blank" rel="noopener"
+             class="w-full sm:w-auto border border-castanho/20 text-castanho px-6 py-3 rounded-full text-xs sm:text-sm font-medium hover:bg-creme transition">
+            Ver perfil no Google
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. COMO FUNCIONA & ENTREGAS -->
+  <section id="como-funciona" class="scroll-mt-20 py-16 sm:py-20 px-5 bg-bege/60 border-y border-castanho/5">
     <div class="max-w-5xl mx-auto">
       <div class="text-center mb-12">
         <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-3">Como Funciona &amp; Entregas</h2>
@@ -134,21 +180,21 @@
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="bg-white/70 border border-castanho/10 rounded-2xl p-6">
+        <div class="bg-creme border border-castanho/10 rounded-2xl p-6">
           <span class="font-serif text-3xl text-dourado font-semibold">01</span>
           <h3 class="font-serif text-xl font-semibold mt-2 mb-2">Encomenda Online</h3>
           <p class="text-sm text-castanho-claro leading-relaxed">
             Escolhe o teu bolo e tamanho. No pagamento seguro via Stripe (MB WAY ou Cartão), podes adicionar <strong>cobertura opcional</strong> e indicar a <strong>data e hora pretendida</strong>.
           </p>
         </div>
-        <div class="bg-white/70 border border-castanho/10 rounded-2xl p-6">
+        <div class="bg-creme border border-castanho/10 rounded-2xl p-6">
           <span class="font-serif text-3xl text-dourado font-semibold">02</span>
           <h3 class="font-serif text-xl font-semibold mt-2 mb-2">48h de Antecedência</h3>
           <p class="text-sm text-castanho-claro leading-relaxed">
             Todos os bolos são confecionados por encomenda para garantir máxima frescura. Por isso, pedimos um mínimo de <strong>48 horas</strong> de antecedência.
           </p>
         </div>
-        <div class="bg-white/70 border border-castanho/10 rounded-2xl p-6">
+        <div class="bg-creme border border-castanho/10 rounded-2xl p-6">
           <span class="font-serif text-3xl text-dourado font-semibold">03</span>
           <h3 class="font-serif text-xl font-semibold mt-2 mb-2">Entrega ou Levantamento</h3>
           <p class="text-sm text-castanho-claro leading-relaxed">
@@ -159,8 +205,8 @@
     </div>
   </section>
 
-  <!-- 4. QUEM SOMOS -->
-  <section id="quem-somos" class="scroll-mt-20 py-16 sm:py-20 px-5 bg-bege/60 border-t border-castanho/5">
+  <!-- 5. QUEM SOMOS -->
+  <section id="quem-somos" class="scroll-mt-20 py-16 sm:py-20 px-5">
     <div class="max-w-4xl mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
         <div class="aspect-[4/5] max-w-sm mx-auto w-full rounded-2xl overflow-hidden bg-bege border border-castanho/10 shadow-sm">
@@ -178,7 +224,7 @@
     </div>
   </section>
 
-  <!-- 5. RODAPÉ LEGAL -->
+  <!-- 6. RODAPÉ LEGAL -->
   <footer class="bg-castanho text-creme/85 py-12 px-5">
     <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-sm">
       <div class="text-center md:text-left">
@@ -191,6 +237,7 @@
 
       <div class="flex flex-wrap justify-center gap-5 text-xs text-creme/75">
         <a href="https://instagram.com/naanabakeryy" target="_blank" rel="noopener" class="hover:text-creme transition">Instagram (@naanabakeryy)</a>
+        <a href="https://share.google/8mjmFxYH51PBZSYgk" target="_blank" rel="noopener" class="hover:text-creme transition">Google</a>
         <button onclick="abrirModal('privacidade')" class="hover:text-creme transition underline">Política de Privacidade</button>
         <button onclick="abrirModal('termos')" class="hover:text-creme transition underline">Termos &amp; Condições</button>
         <a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener" class="hover:text-creme transition underline">Livro de Reclamações</a>
@@ -212,7 +259,7 @@
     </div>
   </div>
 
-  <!-- LÓGICA DO SLIDESHOW DE ENTRADA, CATÁLOGO E PREÇOS -->
+  <!-- LÓGICA DO SLIDESHOW DE ENTRADA, CATÁLOGO, AVALIAÇÕES E PREÇOS -->
   <script>
     // 1. SLIDESHOW AUTOMÁTICO DE ENTRADA (5 FOTOS)
     const HERO_FOTOS = [
@@ -472,6 +519,32 @@
       `;
       containerCaixas.appendChild(card);
     });
+
+    // 4. AVALIAÇÕES CURADAS (assim que receberes comentários no Google, basta adicioná-los aqui)
+    const AVALIACOES = [
+      // Exemplo pronto a usar:
+      // { nome: 'Inês S.', detalhe: 'Bolo de Cenoura · Braga', texto: 'Super fofo e saboroso! Chegou na hora combinada e todos adoraram.' },
+    ];
+
+    const avaliacoesGrid = document.getElementById('avaliacoes-grid');
+    if (AVALIACOES.length > 0) {
+      avaliacoesGrid.classList.remove('hidden');
+      AVALIACOES.forEach((av) => {
+        const card = document.createElement('div');
+        card.className = 'bg-bege/45 border border-castanho/10 rounded-2xl p-6 flex flex-col justify-between gap-4';
+        card.innerHTML = `
+          <div>
+            <div class="text-dourado text-sm tracking-widest mb-3" aria-label="5 estrelas">★★★★★</div>
+            <p class="text-sm text-castanho-claro leading-relaxed italic">“${av.texto}”</p>
+          </div>
+          <div class="pt-3 border-t border-castanho/10">
+            <p class="font-serif text-lg font-semibold text-castanho leading-tight">${av.nome}</p>
+            <p class="text-[11px] uppercase tracking-wider text-dourado/90 mt-0.5">${av.detalhe}</p>
+          </div>
+        `;
+        avaliacoesGrid.appendChild(card);
+      });
+    }
 
     function mudarFoto(produtoId, direcao) {
       const produto = PRODUTOS.find(p => p.id === produtoId);
