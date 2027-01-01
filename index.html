@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NanaBakery | Pastelaria Artesanal em Braga e Barcelos</title>
-  <meta name="description" content="Bolos caseiros feitos por encomenda com entrega grátis em Braga e Barcelos. Bolo de chocolate, cenoura, canela, agrião, brownies e brookies." />
+  <meta name="description" content="Bolos caseiros, brownies, brookies e granola artesanal feitos por encomenda com entrega grátis em Braga e Barcelos." />
   
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -67,7 +67,7 @@
           O sabor caseiro que transforma momentos simples em memórias.
         </h1>
         <p class="text-castanho-claro text-base sm:text-lg max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
-          Bolos feitos com carinho, acabadinhos de sair do forno para a tua mesa. 
+          Bolos e granola feitos com carinho, acabadinhos de sair do forno para a tua mesa. 
           Encomenda online com <strong>48h de antecedência</strong> e entrega <strong>grátis</strong> em Braga e Barcelos.
         </p>
         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
@@ -98,9 +98,9 @@
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-10">
         <p class="uppercase tracking-[0.22em] text-[11px] text-dourado font-semibold mb-2">Menu Artesanal</p>
-        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-2.5">Os Nossos Bolos</h2>
+        <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-2.5">O Nosso Catálogo</h2>
         <p class="text-castanho-claro text-sm max-w-md mx-auto leading-relaxed">
-          Escolhe o tamanho e clica em encomendar. Coberturas opcionais, data de entrega e pagamento (MB WAY ou Cartão) no passo seguinte.
+          Escolhe o tamanho ou pack pretendido e clica em encomendar. Coberturas opcionais, data de entrega e pagamento (MB WAY ou Cartão) no passo seguinte.
         </p>
       </div>
 
@@ -115,13 +115,23 @@
       </div>
 
       <!-- 2B. CAIXAS PARA PARTILHAR (2 cartões horizontais compactos) -->
-      <div>
+      <div class="mb-12">
         <div class="flex items-center gap-4 mb-6">
           <h3 class="font-serif text-2xl font-semibold text-castanho whitespace-nowrap">Caixas para Partilhar</h3>
           <div class="h-px flex-1 bg-castanho/10"></div>
           <span class="hidden sm:inline text-[11px] uppercase tracking-[0.16em] text-castanho-claro/75">Prontas a servir</span>
         </div>
         <div id="catalogo-caixas" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </div>
+
+      <!-- 2C. PEQUENO-ALMOÇO & MERCEARIA (Granola Caseira em cartão horizontal compacto e centrado) -->
+      <div>
+        <div class="flex items-center gap-4 mb-6">
+          <h3 class="font-serif text-2xl font-semibold text-castanho whitespace-nowrap">Pequeno-Almoço &amp; Mercearia</h3>
+          <div class="h-px flex-1 bg-castanho/10"></div>
+          <span class="hidden sm:inline text-[11px] uppercase tracking-[0.16em] text-castanho-claro/75">Sacos individuais de 180 g</span>
+        </div>
+        <div id="catalogo-mercearia" class="max-w-2xl mx-auto"></div>
       </div>
     </div>
   </section>
@@ -133,7 +143,7 @@
         <p class="uppercase tracking-[0.22em] text-[11px] text-dourado font-semibold mb-2">Opinião dos Clientes</p>
         <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-castanho mb-2.5">Avaliações no Google</h2>
         <p class="text-castanho-claro text-sm max-w-md mx-auto leading-relaxed">
-          Cada bolo sai do forno feito à medida. A tua opinião ajuda-nos a chegar a mais mesas em Braga e Barcelos.
+          Cada encomenda sai do forno feita à medida. A tua opinião ajuda-nos a chegar a mais mesas em Braga e Barcelos.
         </p>
       </div>
 
@@ -153,7 +163,7 @@
           Já provaste a NanaBakery?
         </h3>
         <p class="text-sm text-castanho-claro max-w-md mx-auto mb-6 leading-relaxed">
-          Partilha a tua experiência em 30 segundos no Google e ajuda outros clientes a escolher o próximo bolo.
+          Partilha a tua experiência em 30 segundos no Google e ajuda outros clientes a escolher a próxima encomenda.
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -183,14 +193,14 @@
           <span class="font-serif text-3xl text-dourado font-semibold">01</span>
           <h3 class="font-serif text-xl font-semibold mt-2 mb-2">Encomenda Online</h3>
           <p class="text-sm text-castanho-claro leading-relaxed">
-            Escolhe o teu bolo e tamanho. No pagamento seguro via Stripe (MB WAY ou Cartão), podes adicionar <strong>cobertura opcional</strong> e indicar a <strong>data e hora pretendida</strong>.
+            Escolhe o teu bolo, caixa ou pack de granola. No pagamento seguro via Stripe (MB WAY ou Cartão), podes adicionar <strong>cobertura opcional</strong> (nos bolos) e indicar a <strong>data e hora pretendida</strong>.
           </p>
         </div>
         <div class="bg-creme border border-castanho/10 rounded-2xl p-6">
           <span class="font-serif text-3xl text-dourado font-semibold">02</span>
           <h3 class="font-serif text-xl font-semibold mt-2 mb-2">48h de Antecedência</h3>
           <p class="text-sm text-castanho-claro leading-relaxed">
-            Todos os bolos são confecionados por encomenda para garantir máxima frescura. Por isso, pedimos um mínimo de <strong>48 horas</strong> de antecedência.
+            Todos os produtos são confecionados por encomenda para garantir máxima frescura. Por isso, pedimos um mínimo de <strong>48 horas</strong> de antecedência.
           </p>
         </div>
         <div class="bg-creme border border-castanho/10 rounded-2xl p-6">
@@ -247,18 +257,21 @@
     </div>
   </footer>
 
-  <!-- MODAL LEGAL (Privacidade e Termos) -->
-  <div id="modal-legal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-creme text-castanho max-w-lg w-full rounded-2xl p-6 max-h-[80vh] overflow-y-auto shadow-xl">
-      <div class="flex justify-between items-center mb-4">
-        <h3 id="modal-titulo" class="font-serif text-2xl font-semibold"></h3>
-        <button onclick="fecharModal()" class="text-castanho-claro hover:text-castanho text-2xl leading-none">&times;</button>
+  <!-- MODAL (Privacidade, Termos e Informação Nutricional) -->
+  <div id="modal-legal" onclick="if (event.target === this) fecharModal()" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-creme text-castanho max-w-lg w-full rounded-2xl p-6 max-h-[85vh] overflow-y-auto shadow-xl border border-castanho/10">
+      <div class="flex justify-between items-start gap-4 mb-4 pb-3 border-b border-castanho/10">
+        <div>
+          <p id="modal-subtitulo" class="hidden uppercase tracking-[0.18em] text-[10px] text-dourado font-semibold mb-1"></p>
+          <h3 id="modal-titulo" class="font-serif text-2xl font-semibold leading-tight"></h3>
+        </div>
+        <button onclick="fecharModal()" aria-label="Fechar janela" class="text-castanho-claro hover:text-castanho text-2xl leading-none px-1">&times;</button>
       </div>
       <div id="modal-conteudo" class="text-sm text-castanho-claro space-y-3 leading-relaxed"></div>
     </div>
   </div>
 
-  <!-- LÓGICA DO SLIDESHOW DE ENTRADA, CATÁLOGO, AVALIAÇÕES E PREÇOS -->
+  <!-- LÓGICA DO SLIDESHOW DE ENTRADA, CATÁLOGO, AVALIAÇÕES E MODAIS -->
   <script>
     // 1. SLIDESHOW AUTOMÁTICO DE ENTRADA (5 FOTOS)
     const HERO_FOTOS = [
@@ -394,14 +407,44 @@
         detalhe: 'Caixa de 14 pedaços',
         preco: '14,00 €',
         stripeUrl: 'https://buy.stripe.com/14A00k4Qaa758JfeXCdfG0d'
+      },
+      {
+        id: 'granola',
+        categoria: 'mercearia',
+        etiqueta: 'Novidade',
+        nome: 'Granola Caseira',
+        descricao: 'Crocante e tostada no forno com flocos de aveia, caju, amendoim, mel, sementes de chia e sésamo e um toque de canela e baunilha.',
+        imagens: [
+          'img/granola-1.jpg',
+          'img/granola-2.jpg',
+          'img/granola-3.jpg',
+          'img/granola-4.jpg',
+          'img/granola-5.jpg',
+          'img/granola-6.jpg'
+        ],
+        tipo: 'tamanhos',
+        temCoberturas: false,
+        modalNutricional: 'nutricionalGranola',
+        opcoes: [
+          { label: '2 Sacos', peso: '2 sacos de 180 g · 360 g total',  poupanca: '',              preco: '7,50 €',  stripeUrl: 'https://buy.stripe.com/4gM9AU3M62EDcZv4iYdfG0h' },
+          { label: '4 Sacos', peso: '4 sacos de 180 g · 720 g total',  poupanca: 'Poupa 1,00 €',  preco: '14,00 €', stripeUrl: 'https://buy.stripe.com/8x2cN6aauenl3oVcPudfG0i' },
+          { label: '6 Sacos', peso: '6 sacos de 180 g · 1,08 kg total', poupanca: 'Poupa 2,50 €', preco: '20,00 €', stripeUrl: 'https://buy.stripe.com/7sYdRa4Qa1AzbVr5n2dfG0j' }
+        ]
       }
     ];
 
     const indiceFotoAtual = {};
     const containerBolos = document.getElementById('catalogo-bolos');
     const containerCaixas = document.getElementById('catalogo-caixas');
+    const containerMercearia = document.getElementById('catalogo-mercearia');
 
     function criarCarrosselHTML(p, classeContainer) {
+      const etiquetaHTML = p.etiqueta ? `
+        <span class="absolute top-2.5 left-2.5 z-10 bg-dourado/95 backdrop-blur-sm text-creme text-[10px] font-semibold uppercase tracking-widest px-2.5 py-0.5 rounded-full shadow-sm">
+          ✨ ${p.etiqueta}
+        </span>
+      ` : '';
+
       const temVariasFotos = p.imagens.length > 1;
       const controlosCarrossel = temVariasFotos ? `
           <button type="button" onclick="mudarFoto('${p.id}', -1)" aria-label="Foto anterior"
@@ -423,6 +466,7 @@
 
       return `
         <div class="relative ${classeContainer} bg-bege overflow-hidden group">
+          ${etiquetaHTML}
           <img id="img-${p.id}" src="${p.imagens[0]}" alt="${p.nome}" class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.03]"
                onerror="this.src='https://placehold.co/600x450/F0E9DF/3B281E?text=${encodeURIComponent(p.nome)}'">
           ${controlosCarrossel}
@@ -492,31 +536,89 @@
         return;
       }
 
-      // 2. CAIXAS PARA PARTILHAR (cartões horizontais elegantes, zero espaço vazio)
-      const card = document.createElement('div');
-      card.id = p.id;
-      card.className = 'scroll-mt-24 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm hover:shadow-md hover:border-dourado/35 transition flex flex-col sm:flex-row';
+      // 2. CAIXAS PARA PARTILHAR (cartões horizontais elegantes)
+      if (p.categoria === 'caixas') {
+        const card = document.createElement('div');
+        card.id = p.id;
+        card.className = 'scroll-mt-24 bg-creme rounded-2xl overflow-hidden border border-castanho/10 shadow-sm hover:shadow-md hover:border-dourado/35 transition flex flex-col sm:flex-row';
 
-      card.innerHTML = `
-        <div class="sm:w-44 md:w-48 shrink-0">
-          ${criarCarrosselHTML(p, 'aspect-[4/3] sm:aspect-auto sm:h-full')}
-        </div>
-        <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-4">
-          <div>
-            <div class="flex justify-between items-baseline gap-2 mb-0.5">
-              <h4 class="font-serif text-2xl leading-tight font-semibold text-castanho">${p.nome}</h4>
-              <span class="font-semibold text-base text-dourado whitespace-nowrap">${p.preco}</span>
-            </div>
-            <p class="text-[11px] uppercase tracking-wider text-dourado/90 font-medium mb-2">${p.detalhe}</p>
-            <p class="text-xs sm:text-sm text-castanho-claro leading-relaxed">${p.descricao}</p>
+        card.innerHTML = `
+          <div class="sm:w-44 md:w-48 shrink-0">
+            ${criarCarrosselHTML(p, 'aspect-[4/3] sm:aspect-auto sm:h-full')}
           </div>
-          <a href="${p.stripeUrl}" target="_blank" rel="noopener"
-             class="block w-full sm:w-auto sm:self-start text-center bg-castanho text-creme px-6 py-2.5 rounded-full text-xs font-medium tracking-wide hover:bg-dourado transition">
-            Encomendar
-          </a>
-        </div>
-      `;
-      containerCaixas.appendChild(card);
+          <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex justify-between items-baseline gap-2 mb-0.5">
+                <h4 class="font-serif text-2xl leading-tight font-semibold text-castanho">${p.nome}</h4>
+                <span class="font-semibold text-base text-dourado whitespace-nowrap">${p.preco}</span>
+              </div>
+              <p class="text-[11px] uppercase tracking-wider text-dourado/90 font-medium mb-2">${p.detalhe}</p>
+              <p class="text-xs sm:text-sm text-castanho-claro leading-relaxed">${p.descricao}</p>
+            </div>
+            <a href="${p.stripeUrl}" target="_blank" rel="noopener"
+               class="block w-full sm:w-auto sm:self-start text-center bg-castanho text-creme px-6 py-2.5 rounded-full text-xs font-medium tracking-wide hover:bg-dourado transition">
+              Encomendar
+            </a>
+          </div>
+        `;
+        containerCaixas.appendChild(card);
+        return;
+      }
+
+      // 3. PEQUENO-ALMOÇO & MERCEARIA (Granola Caseira — cartão horizontal compacto com packs e declaração nutricional)
+      if (p.categoria === 'mercearia') {
+        const inicial = p.opcoes[0];
+        const card = document.createElement('div');
+        card.id = p.id;
+        card.className = 'scroll-mt-24 bg-creme rounded-2xl overflow-hidden border border-dourado/35 shadow-sm hover:shadow-md transition flex flex-col sm:flex-row';
+
+        card.innerHTML = `
+          <div class="sm:w-56 md:w-60 shrink-0">
+            ${criarCarrosselHTML(p, 'aspect-[4/3] sm:aspect-auto sm:h-full')}
+          </div>
+          <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex justify-between items-baseline gap-2 mb-0.5">
+                <h4 class="font-serif text-2xl leading-tight font-semibold text-castanho">${p.nome}</h4>
+                <span id="preco-${p.id}" class="font-semibold text-lg text-dourado whitespace-nowrap">${inicial.preco}</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2 mb-2.5">
+                <p id="peso-${p.id}" class="text-[11px] uppercase tracking-wider text-dourado/90 font-medium">${inicial.peso}</p>
+                <span id="poupanca-${p.id}" class="hidden text-[10px] font-semibold bg-dourado/15 text-dourado px-2 py-0.5 rounded-full"></span>
+              </div>
+
+              <p class="text-xs sm:text-sm text-castanho-claro leading-relaxed mb-4">${p.descricao}</p>
+
+              <!-- Seletor de Packs -->
+              <div class="grid grid-cols-3 gap-1 bg-bege/80 p-0.5 rounded-lg mb-3">
+                ${p.opcoes.map((op, i) => `
+                  <button type="button"
+                    onclick="mudarTamanho('${p.id}', ${i})"
+                    class="btn-tam-${p.id} text-[11px] py-1.5 rounded-md font-medium transition ${i === 0 ? 'bg-castanho text-creme shadow-sm' : 'text-castanho-claro hover:text-castanho'}">
+                    ${op.label}
+                  </button>
+                `).join('')}
+              </div>
+
+              <!-- Botão discreto para abrir o pop-up nutricional -->
+              <button type="button" onclick="abrirModal('${p.modalNutricional}')"
+                class="inline-flex items-center gap-1.5 text-[11px] font-medium text-castanho-claro hover:text-dourado underline underline-offset-4 transition">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" />
+                </svg>
+                <span>Ver ingredientes e declaração nutricional</span>
+              </button>
+            </div>
+
+            <a id="link-${p.id}" href="${inicial.stripeUrl}" target="_blank" rel="noopener"
+               class="block w-full text-center bg-castanho text-creme py-2.5 rounded-full text-xs font-medium tracking-wide hover:bg-dourado transition">
+              Encomendar
+            </a>
+          </div>
+        `;
+        containerMercearia.appendChild(card);
+      }
     });
 
     // 4. AVALIAÇÕES CURADAS (assim que receberes comentários escritos no Google, basta adicioná-los aqui)
@@ -568,6 +670,17 @@
       document.getElementById(`peso-${produtoId}`).textContent = opcao.peso;
       document.getElementById(`link-${produtoId}`).href = opcao.stripeUrl;
 
+      const poupancaEl = document.getElementById(`poupanca-${produtoId}`);
+      if (poupancaEl) {
+        if (opcao.poupanca) {
+          poupancaEl.textContent = opcao.poupanca;
+          poupancaEl.classList.remove('hidden');
+        } else {
+          poupancaEl.textContent = '';
+          poupancaEl.classList.add('hidden');
+        }
+      }
+
       if (produto.temCoberturas) {
         const cob = COBERTURAS_POR_TAMANHO[opcao.label];
         const acucarEl = document.getElementById(`cob-acucar-${produtoId}`);
@@ -588,9 +701,10 @@
       });
     }
 
-    // Modais Legais
-    const TEXTOS_LEGAIS = {
+    // 5. CONTEÚDO DOS MODAIS (Legal + Declaração Nutricional da Granola)
+    const CONTEUDO_MODAIS = {
       privacidade: {
+        subtitulo: 'Informação Legal',
         titulo: 'Política de Privacidade (RGPD)',
         texto: `
           <p>A NanaBakery respeita a sua privacidade. Este website não armazena dados bancários nem recolhe cookies de rastreamento.</p>
@@ -599,24 +713,130 @@
         `
       },
       termos: {
+        subtitulo: 'Informação Legal',
         titulo: 'Termos e Condições',
         texto: `
           <p><strong>Antecedência:</strong> Todas as encomendas requerem um mínimo de 48 horas de antecedência.</p>
           <p><strong>Entregas:</strong> Entrega gratuita exclusiva nos concelhos de Braga e Barcelos, ou levantamento em local combinado.</p>
           <p><strong>Cancelamentos:</strong> Por se tratarem de produtos alimentares perecíveis feitos por encomenda, só são aceites cancelamentos com reembolso até 36 horas antes da data de entrega combinada.</p>
         `
+      },
+      nutricionalGranola: {
+        subtitulo: 'Informação Alimentar · Reg. (UE) 1169/2011',
+        titulo: 'Granola Caseira',
+        texto: `
+          <div class="overflow-x-auto rounded-xl border border-castanho/15 bg-white/70">
+            <table class="w-full text-xs text-left border-collapse">
+              <thead>
+                <tr class="bg-bege/80 text-castanho border-b border-castanho/15">
+                  <th class="py-2.5 px-3 font-semibold">Declaração Nutricional</th>
+                  <th class="py-2.5 px-2.5 text-right font-semibold whitespace-nowrap">Por 100 g</th>
+                  <th class="py-2.5 px-2.5 text-right font-semibold whitespace-nowrap">Porção (30 g)</th>
+                  <th class="py-2.5 px-2.5 text-right font-semibold whitespace-nowrap">%DR*</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-castanho/10 text-castanho-claro">
+                <tr>
+                  <td class="py-2 px-3 font-medium text-castanho">Energia</td>
+                  <td class="py-2 px-2.5 text-right whitespace-nowrap">1887 kJ<br><span class="text-[11px]">452 kcal</span></td>
+                  <td class="py-2 px-2.5 text-right whitespace-nowrap">566 kJ<br><span class="text-[11px]">136 kcal</span></td>
+                  <td class="py-2 px-2.5 text-right">7%</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 font-medium text-castanho">Lípidos</td>
+                  <td class="py-2 px-2.5 text-right">22,8 g</td>
+                  <td class="py-2 px-2.5 text-right">6,8 g</td>
+                  <td class="py-2 px-2.5 text-right">10%</td>
+                </tr>
+                <tr class="bg-bege/25">
+                  <td class="py-1.5 pl-6 pr-3 italic">dos quais saturados</td>
+                  <td class="py-1.5 px-2.5 text-right">7,4 g</td>
+                  <td class="py-1.5 px-2.5 text-right">2,2 g</td>
+                  <td class="py-1.5 px-2.5 text-right">11%</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 font-medium text-castanho">Hidratos de carbono</td>
+                  <td class="py-2 px-2.5 text-right">42,9 g</td>
+                  <td class="py-2 px-2.5 text-right">12,9 g</td>
+                  <td class="py-2 px-2.5 text-right">5%</td>
+                </tr>
+                <tr class="bg-bege/25">
+                  <td class="py-1.5 pl-6 pr-3 italic">dos quais açúcares</td>
+                  <td class="py-1.5 px-2.5 text-right">7,0 g</td>
+                  <td class="py-1.5 px-2.5 text-right">2,1 g</td>
+                  <td class="py-1.5 px-2.5 text-right">2%</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 font-medium text-castanho">Fibra</td>
+                  <td class="py-2 px-2.5 text-right">9,4 g</td>
+                  <td class="py-2 px-2.5 text-right">2,8 g</td>
+                  <td class="py-2 px-2.5 text-right">—</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 font-medium text-castanho">Proteínas</td>
+                  <td class="py-2 px-2.5 text-right">14,4 g</td>
+                  <td class="py-2 px-2.5 text-right">4,3 g</td>
+                  <td class="py-2 px-2.5 text-right">9%</td>
+                </tr>
+                <tr>
+                  <td class="py-2 px-3 font-medium text-castanho">Sal</td>
+                  <td class="py-2 px-2.5 text-right">0,03 g</td>
+                  <td class="py-2 px-2.5 text-right">0,01 g</td>
+                  <td class="py-2 px-2.5 text-right">&lt;1%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="text-[11px] text-castanho-claro/80">
+            *Dose de Referência (DR) para um adulto médio (8400 kJ / 2000 kcal). Cada saco de 180 g contém 6 porções de 30 g.
+          </p>
+
+          <div class="pt-2 border-t border-castanho/10 space-y-2 text-xs">
+            <p>
+              <strong class="text-castanho">Ingredientes:</strong> Flocos de <strong class="text-castanho">aveia</strong> (contém <strong class="text-castanho">glúten</strong>), <strong class="text-castanho">castanha de caju</strong>, <strong class="text-castanho">amendoim</strong>, mel, óleo de coco, <strong class="text-castanho">sementes de sésamo</strong>, sementes de chia, canela e extrato de baunilha.
+            </p>
+            <p class="text-castanho-claro/85">
+              <strong class="text-castanho">Alergénios:</strong> Destacados a negrito na lista de ingredientes. Pode conter vestígios de outros <strong class="text-castanho">frutos de casca rija</strong>, <strong class="text-castanho">leite</strong>, <strong class="text-castanho">ovos</strong> e <strong class="text-castanho">soja</strong>.
+            </p>
+          </div>
+
+          <div class="bg-bege/55 border border-castanho/10 rounded-xl p-3 text-xs space-y-1">
+            <p><strong class="text-castanho">Peso líquido:</strong> 180 g por saco (Pack 2: 360 g · Pack 4: 720 g · Pack 6: 1,08 kg).</p>
+            <p><strong class="text-castanho">Conservação:</strong> Conservar em local fresco e seco, ao abrigo da luz. Após abertura, manter a embalagem bem fechada e consumir de preferência no prazo de 3 a 4 semanas.</p>
+          </div>
+
+          <p class="text-[11px] text-castanho-claro/70 italic">
+            Valores médios calculados a partir dos ingredientes da receita artesanal.
+          </p>
+        `
       }
     };
 
     function abrirModal(tipo) {
-      document.getElementById('modal-titulo').textContent = TEXTOS_LEGAIS[tipo].titulo;
-      document.getElementById('modal-conteudo').innerHTML = TEXTOS_LEGAIS[tipo].texto;
+      const dados = CONTEUDO_MODAIS[tipo];
+      if (!dados) return;
+
+      const subEl = document.getElementById('modal-subtitulo');
+      if (dados.subtitulo) {
+        subEl.textContent = dados.subtitulo;
+        subEl.classList.remove('hidden');
+      } else {
+        subEl.classList.add('hidden');
+      }
+
+      document.getElementById('modal-titulo').textContent = dados.titulo;
+      document.getElementById('modal-conteudo').innerHTML = dados.texto;
       document.getElementById('modal-legal').classList.remove('hidden');
     }
 
     function fecharModal() {
       document.getElementById('modal-legal').classList.add('hidden');
     }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') fecharModal();
+    });
 
     document.getElementById('ano').textContent = new Date().getFullYear();
   </script>
